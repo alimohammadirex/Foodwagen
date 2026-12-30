@@ -1,0 +1,53 @@
+@media only screen and (max-width:400px){
+    nav.desktop{
+        display: none;
+        
+    }
+    nav.mobile{
+        display: block;
+        padding-left: 60px;
+    }
+    .hero-part {
+        width: 1000px;
+    }
+    .container-mobile{
+      padding: 0 70px;
+}
+.foods-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+.text{
+    width: 290px;
+    padding-bottom: 50px;
+}
+.input{
+width: 300px;
+padding-bottom: 50px; 
+
+}
+.search-rows{
+    height: 40px;
+    width: 220px;
+    display: flex;
+    flex-direction: column;
+}
+.search-rows input{
+    width: 250px;
+    background-color: #fff;
+}
+.search-rows{
+     background-color: #fff;
+}
+.btn{
+    position: relative;
+    right: 70%;
+    top: 60%;
+}
+.right-part img{
+    display: none;
+}
+
+}
